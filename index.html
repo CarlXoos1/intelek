@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Intelektuwalisasyon ng Wikang Filipino</title>
+<meta name="description" content="Pagsusulit para sa pag-aaral ng Intelektuwalisasyon ng Wikang Filipino: Filipinolohiya, globalisasyon, intelektuwalismo, pananaliksik, multilingguwalismo at ortograpiya.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Intelek Quiz">
+<meta property="og:title" content="Intelektuwalisasyon ng Wikang Filipino">
+<meta property="og:description" content="Pagsusulit para sa pag-aaral ng Intelektuwalisasyon ng Wikang Filipino: Filipinolohiya, globalisasyon, intelektuwalismo, pananaliksik, multilingguwalismo at ortograpiya.">
+<meta property="og:url" content="https://intelek.onrender.com/">
+<meta property="og:locale" content="fil_PH">
+<meta property="og:image" content="https://intelek.onrender.com/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Natsu, Lucy, Gray, Erza at Happy mula sa anime na Fairy Tail">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://intelek.onrender.com/">
+<meta name="twitter:image" content="https://intelek.onrender.com/og-image.png">
+<meta name="twitter:image:alt" content="Natsu, Lucy, Gray, Erza at Happy mula sa anime na Fairy Tail">
+<meta name="twitter:title" content="Intelektuwalisasyon ng Wikang Filipino">
+<meta name="twitter:description" content="Pagsusulit para sa pag-aaral ng Intelektuwalisasyon ng Wikang Filipino: Filipinolohiya, globalisasyon, intelektuwalismo, pananaliksik, multilingguwalismo at ortograpiya.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f3f7fc">
+<meta name="application-name" content="Intelek Quiz">
+<link rel="canonical" href="https://intelek.onrender.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%93%9D%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --u:8px;
+  --ease:cubic-bezier(.4,0,.2,1);
+  --bg:hsla(210,60%,97%,1);
+  --surface:hsla(225,50%,92%,1);
+  --paper:hsla(0,0%,100%,.78);
+  --accent:hsla(14,90%,76%,1);
+  --accent-soft:hsla(14,90%,76%,.28);
+  --ink:hsla(225,30%,22%,1);
+  --mute:hsla(225,14%,42%,1);
+  --line:hsla(225,30%,22%,.12);
+  --ok:hsla(145,50%,84%,1);
+  --bad:hsla(355,75%,88%,1);
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:calc(var(--u)*3);scroll-behavior:smooth;background:var(--bg)}
+*,*::before,*::after{box-sizing:border-box}
+body{max-width:calc(var(--u)*90);margin:0 auto;padding:calc(var(--u)*4) calc(var(--u)*2) calc(var(--u)*8);background:var(--bg);color:var(--ink);font:400 16px/1.5 Nunito,system-ui,sans-serif}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:700;margin:0;line-height:1.25}
+h1{font-size:clamp(28px,7vw,40px)}
+h2{font-size:24px}
+.masthead{margin-bottom:calc(var(--u)*3);animation:rise .6s var(--ease) both}
+.masthead p{margin:var(--u) 0 0;color:var(--mute)}
+.tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(calc(var(--u)*17),1fr));gap:var(--u);margin-bottom:calc(var(--u)*3);animation:rise .6s var(--ease) .1s both}
+.tab{font:700 15px/1.25 Nunito,sans-serif;color:var(--ink);background:var(--surface);border:0;border-radius:calc(var(--u)*2);padding:calc(var(--u)*1.5) calc(var(--u)*2);min-height:calc(var(--u)*7);cursor:pointer;text-align:left;transition:background .3s var(--ease),transform .3s var(--ease)}
+.tab small{display:block;font-weight:600;color:var(--mute)}
+.tab:hover{transform:translateY(calc(var(--u)*-.5))}
+.tab[aria-current="true"]{background:var(--accent)}
+.tab[aria-current="true"] small{color:var(--ink)}
+.summary{background:var(--surface);border-radius:calc(var(--u)*3);padding:calc(var(--u)*3);margin-bottom:calc(var(--u)*3);animation:rise .5s var(--ease) both}
+.summary[hidden]{display:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--u);margin:calc(var(--u)*2) 0;padding:0}
+.stat{display:flex;flex-direction:column-reverse;background:var(--paper);border-radius:calc(var(--u)*2);padding:calc(var(--u)*2) var(--u);text-align:center}
+.stat dt{font-weight:600;color:var(--mute)}
+.stat dd{margin:0;font:700 32px/1.25 Fraunces,Georgia,serif;color:var(--ink)}
+.stat.ok{background:var(--ok)}
+.stat.bad{background:var(--bad)}
+.meter{height:calc(var(--u)*1.5);border-radius:99px;background:var(--paper);overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width 1s var(--ease)}
+.verdict{margin:calc(var(--u)*2) 0 0;color:var(--mute)}
+.heading{display:flex;align-items:baseline;justify-content:space-between;gap:calc(var(--u)*2);flex-wrap:wrap;margin-bottom:calc(var(--u)*2)}
+.count{margin:0;color:var(--mute);font-weight:600}
+.count output{color:var(--ink);font-weight:700}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:calc(var(--u)*2)}
+.item{background:var(--surface);border-radius:calc(var(--u)*3);padding:calc(var(--u)*3);animation:rise .5s var(--ease) both;animation-delay:calc(var(--i)*40ms)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{display:grid;grid-template-columns:calc(var(--u)*4) 1fr;gap:calc(var(--u)*2);align-items:start;float:left;width:100%;padding:0;margin-bottom:calc(var(--u)*2);font:600 19px/1.5 Fraunces,Georgia,serif}
+legend strong{font-weight:700;background:var(--accent-soft);border-radius:calc(var(--u)*.5);padding:0 calc(var(--u)*.5)}
+cite,i,em{font-style:italic}
+q{quotes:"\201C" "\201D" "\2018" "\2019"}
+.num{display:grid;place-items:center;width:calc(var(--u)*4);height:calc(var(--u)*4);border-radius:50%;background:var(--paper);font:700 15px/1 Nunito,sans-serif}
+.choices{clear:both;display:grid;gap:var(--u)}
+.choice{position:relative;display:grid;grid-template-columns:calc(var(--u)*4) 1fr;gap:calc(var(--u)*2);align-items:center;min-height:calc(var(--u)*7);padding:var(--u) calc(var(--u)*2);background:var(--paper);border:2px solid transparent;border-radius:calc(var(--u)*2);cursor:pointer;transition:background .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease)}
+.choice:hover{border-color:var(--accent);transform:translateX(calc(var(--u)*.5))}
+.choice input{position:absolute;opacity:0;pointer-events:none}
+.key{display:grid;place-items:center;width:calc(var(--u)*4);height:calc(var(--u)*4);border-radius:50%;background:var(--surface);font:700 15px/1 Nunito,sans-serif;transition:background .3s var(--ease)}
+.choice:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.choice:has(input:checked) .key{background:var(--accent)}
+.choice:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+.choice.is-correct{background:var(--ok);border-color:hsla(145,45%,55%,1)}
+.choice.is-wrong{background:var(--bad);border-color:hsla(355,60%,65%,1)}
+.locked .choice{cursor:default;transform:none}
+.locked .choice.is-correct{background:var(--ok);border-color:hsla(145,45%,55%,1)}
+.locked .choice.is-wrong{background:var(--bad);border-color:hsla(355,60%,65%,1)}
+.locked .choice.is-correct .key,.locked .choice.is-wrong .key{background:var(--paper)}
+.note{margin:calc(var(--u)*2) 0 0;font-weight:700}
+.note[hidden]{display:none}
+.actions{display:flex;flex-wrap:wrap;gap:calc(var(--u)*2);margin:calc(var(--u)*3) 0 0;padding:0;list-style:none}
+.btn{font:700 16px/1.5 Nunito,sans-serif;color:var(--ink);background:var(--accent);border:0;border-radius:99px;min-height:calc(var(--u)*6);padding:var(--u) calc(var(--u)*4);cursor:pointer;transition:transform .3s var(--ease),opacity .3s var(--ease),background .3s var(--ease)}
+.btn:hover:not(:disabled){transform:translateY(calc(var(--u)*-.5))}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.quiet{background:var(--surface)}
+footer{margin-top:calc(var(--u)*6);color:var(--mute);font-size:14px;text-align:center}
+@keyframes rise{from{opacity:0;transform:translateY(calc(var(--u)*2))}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+  <header class="masthead">
+    <h1>Intelektuwalisasyon ng Wikang Filipino</h1>
+    <p>Choose a part, answer all the questions, and then submit to see your score.</p>
+  </header>
+  <nav class="tabs" id="tabs" aria-label="Parts"></nav>
+  <main>
+    <section class="summary" id="summary" aria-live="polite" aria-label="Results" hidden></section>
+    <form id="quiz" novalidate></form>
+  </main>
+  <footer><p>Batay sa mga babasahin nina Bayani S. Abadilla, Feorillo Petronilo A. Demeterio III, Renato Constantino, Ernesto Constantino, Joshua Mariz B. Felicilda at Pamela C. Constantino, at sa talahanayan ng ortograpiya.</p></footer>
+<script>
+const lessons = [
+  {
+    name: "Part 1",
+    title: "Epistemolohiyang Filipino",
+    q: [
+      ["Ano ang dalawang pangunahing saklaw ng siyensiya ayon sa akda?", "Karunungan tungkol sa tao at karunungan tungkol sa natural na kalikasan", "Karunungan tungkol sa agham at karunungan tungkol sa sining", "Karunungan tungkol sa wika at karunungan tungkol sa kasaysayan", "Karunungan tungkol sa lipunan at karunungan tungkol sa relihiyon"],
+      ["Alin ang tamang pagkakasunod ng proseso bago pagtibayin ang totoo sa siyensiya?", "Haka, obserbasyon, ebalwasyon, validasyon at konklusyon", "Obserbasyon, konklusyon, haka, ebalwasyon at validasyon", "Konklusyon, haka, validasyon, obserbasyon at ebalwasyon", "Ebalwasyon, haka, konklusyon, obserbasyon at validasyon"],
+      ["Ano ang tawag sa ugat ng kaalaman o impormasyon sa siyensiya ng karunungan?", "Etimolohiya", "Ontolohiya", "Aksiyolohiya", "Sintaktiks"],
+      ["Ano ang aksiyolohiya ayon sa akda?", "Karunungan hinggil sa pagpapahalagang pantao", "Karunungan hinggil sa ugat ng salita", "Karunungan hinggil sa galaw ng kaalaman", "Karunungan hinggil sa tunog ng wika"],
+      ["Ano ang tatlong bahaging bumubuo sa diyalektika sa karunungan ayon sa akda?", "Tesis, antitesis at sintesis", "Haka, teorya at batas", "Simula, gitna at wakas", "Ideya, salita at gawa"],
+      ["Kailan nagsimula ang talino ng Pilipino ayon sa akda?", "Panahon ng Plestosin, 250,000 taon bago si Kristo", "Panahon ng Neolitiko, 25,000 taon bago si Kristo", "Panahon ng Bakal, 2,500 taon bago si Kristo", "Panahon ng Espanyol, 1565"],
+      ["Ano ang tawag ni Abadilla sa kulturang inihasik ng simbahan sa loob ng 333 taon?", "Kulturang ungas", "Kulturang bansot", "Kulturang mestiso", "Kulturang burgis"],
+      ["Sino ang may-akda ng tulang “Republikang Basahan” na sinipi sa akda?", "Teodoro A. Agoncillo", "Jose Corazon de Jesus", "Amado V. Hernandez", "Francisco Balagtas"],
+      ["Anong dalawang institusyon ang binanggit na “namamahala” sa mga negosyo ng mga naghaharing uri sa daigdig?", "IMF at World Bank", "UN at WHO", "ASEAN at APEC", "NATO at WTO"],
+      ["Sino ang binanggit sa dulong bahagi ng akda na nagsabing ang karunungan ay kapangyarihan?", "Voltaire", "Francis Bacon", "Karl Marx", "Paulo Freire"],
+      ["Ano ang mahigpit na balakid sa epistemolohiyang Pilipino ayon sa akda?", "Dogmatismo at panatisismo", "Wikang Filipino", "Kalayaan", "Edukasyong pormal"],
+      ["Ano ang tatlong dimensiyon ng buhay na pinaiiralan ng Filipinolohiya sa kalinangan?", "Ekonomiya, pulitika at kultura", "Relihiyon, edukasyon at wika", "Agham, sining at teknolohiya", "Pamilya, paaralan at simbahan"],
+      ["Ano ang kalayaan ayon sa akda?", "Pagkilala sa pangangailangan", "Pagtakas sa batas", "Pagtanggi sa pagbabago", "Pagsunod sa awtoridad"],
+      ["Ano ang <strong>tanging</strong> hindi nagbabago ayon sa akda?", "Ang pagbabago", "Ang karunungan", "Ang wika", "Ang kalikasan"],
+      ["Paano naiiba ang karunungan sa kaalaman o impormasyon ayon sa akda?", "Ito ay likha ng pagsusuri ng talino sa mga datos sa memorya gamit ang mga pamamaraang maka-agham", "Ito ay mga datos na nasasabat ng mga sentido at naiimbak sa memorya", "Ito ay mga ideyang tinanggap nang hindi sinusuri", "Ito ay mga sabi-sabi ng nakararami"],
+      ["Ano ang tawag sa taong lumihis sa kalakaran ng lipunang kolonyal ayon sa akda?", "Taong-labas (<em>social deviance</em>)", "Utak de kahon", "Indiyo", "Alipin"],
+      ["Ano ang batayan ng kagalingan ng isang konsepto ayon sa akda?", "Kung mabisa itong nakawawasak ng katangahan", "Kung tinatanggap ito ng nakararami", "Kung galing ito sa ibang bansa", "Kung matagal na itong ginagamit"],
+      ["Ano ang nalikha ng sinaunang tao sa pagkiskis ng dalawang bato, na itinuturing na “gintong mohon” sa punto ng karunungan?", "Apoy", "Alibata", "Sandata", "Palay"],
+      ["Ano ang nagpapakilos sa kahulugan, kabuluhan at katuturan ng mga ginagawa ng tao sa pamumuhay?", "<em>Ideomotor</em>", "Etimolohiya", "Aksiyolohiya", "Sintaktiks"],
+      ["Ano ang sintaktiks ayon sa akda?", "Isang sangay ng semyotika", "Isang sangay ng etimolohiya", "Isang sangay ng aksiyolohiya", "Isang uri ng alibata"],
+      ["Ano ang kailangang gawin sa karunungang maka-agham bago ito kilalaning totoo?", "Isalang muna sa mahigpit na proseso ng agham", "Tanggapin agad ng simbahan", "Ipalaganap muna sa <em>mass media</em>", "Ipasa muna sa gobyerno"],
+      ["Ano ang naging bunga ng sistematikong indoktrinasyon ng simbahan at panikil ng gobyerno sa loob ng 333 taon?", "Luno ang katinuan at lumpo ang pagkatao ng madlang Indiyo", "Lumakas ang katalinuhan ng sambayanan", "Yumaman ang mga katutubo", "Naging pantay ang lahat ng uri"],
+      ["Alin ang limang bansang binanggit bilang matitinding naghaharing uri sa daigdig?", "Amerika, Inglatera, Alemanya, Italya at Hapon", "Amerika, Rusya, Tsina, India at Brazil", "Pransya, Espanya, Portugal, Olanda at Belhika", "Amerika, Kanada, Mehiko, Kuba at Brazil"]
+    ]
+  },
+  {
+    name: "Part 2",
+    title: "Wisyo ng Konseptong Filipinolohiya",
+    q: [
+      ["Ilang taon umiral ang rehimeng kolonyal ng Espanya sa Pilipinas ayon kay Abadilla?", "333 taon (1565–1898)", "300 taon (1521–1821)", "377 taon (1521–1898)", "250 taon (1565–1815)"],
+      ["Ano ang tawag sa pamahalaang pinamumunuan ng mga prayle sa panahon ng Espanyol?", "Gobyernong Praylokrasya", "Gobyernong papet", "Komonwelt", "Gobyernong rebolusyonaryo"],
+      ["Sino ang Griyegong topograpistang naglapat ng pangalang Islas Maniolas sa mapa ng mundo?", "Claudio Ptolemy", "Ferdinand Magellan", "Julius Caesar", "Christopher Columbus"],
+      ["Anong “armas kultural” ang ginamit ng Estados Unidos para bumitag sa katinuan ng mga Pilipino?", "Edukasyon", "Relihiyon", "Hukbong sandatahan", "Kalakalan"],
+      ["Ano ang dalawang sangkap ng pagkatao sa lipunang Pilipino ayon sa akda?", "Katauhang bayolohikal at katauhang kultural", "Katauhang pisikal at espirituwal", "Katauhang burgis at proletaryo", "Katauhang lokal at dayuhan"],
+      ["Ayon sa akda, sino ang lumilikha ng kasaysayan ng bayan?", "Ang mamamayan, hindi ang mga lider", "Ang mga lider ng gobyerno", "Ang simbahan", "Ang mga dayuhang mananakop"],
+      ["Sino ang ibinigay ng akda na halimbawa ng sikohenesis?", "Gat. Andres Bonifacio", "Emilio Aguinaldo", "Jose Rizal", "Apolinario Mabini"],
+      ["Alin ang limang aparato ng ideolohiya na binanggit?", "Pamilya, paaralan, simbahan, gobyerno at <em><em>mass media</em></em>", "Pamilya, paaralan, simbahan, militar at bangko", "Paaralan, korte, kongreso, palengke at pamilya", "Simbahan, gobyerno, <em><em>mass media</em></em>, unyon at partido"],
+      ["Ano ang tinutukoy na “angkan ng Diyos” sa akda?", "Iilang makapangyarihang angkan (10% ng populasyon) na kumokontrol sa ekonomiya, pulitika at kultura", "Mga prayle noong panahon ng Espanyol", "Mga katutubong lider ng barangay", "Mga manggagawang anakpawis"],
+      ["Sino ang sinipi sa pambungad ng akda na nagsabing “Kapangyarihan ang Karunungan”?", "Francis Bacon", "Voltaire", "Karl Marx", "Paulo Freire"],
+      ["Paano inilarawan ni Abadilla sa dulong bahagi ng akda ang akademya at ang mga guro?", "Punerarya ng utak ang akademya at embalsamador ng talino ang mga guro", "Hardin ng talino ang akademya at hardinero ng isip ang mga guro", "Aklatan ng bayan ang akademya at tagapag-ingat ng kaalaman ang mga guro", "Pabrika ng karunungan ang akademya at inhenyero ng isip ang mga guro"],
+      ["Ano ang apat na elemento ng estado ayon sa akda?", "Taumbayan, teritoryo, gobyerno at kasarinlan", "Relihiyon, wika, kultura at kasaysayan", "Hukbo, simbahan, korte at kongreso", "Lupa, kapital, paggawa at kalakalan"],
+      ["Saan idineklara ang kalayaan ng mga Indiyo noong 1898?", "Kawit, Kabite", "Pugadlawin", "Malolos, Bulacan", "Biak-na-Bato"],
+      ["Ano ang dalawang magkasalungat na kilatis ng kaisipan sa kulturang Pilipino ayon sa akda?", "Diwang burgis at diwang masa", "Diwang makabayan at diwang dayuhan", "Diwang relihiyoso at diwang siyentipiko", "Diwang lungsod at diwang bukid"],
+      ["Ano ang naging pamantayan ng karunungan sa edukasyong itinaguyod ng Amerika sa Pilipinas?", "Kabihasaan sa pagsasalita ng wikang Ingles", "Kahusayan sa wikang Filipino", "Kaalaman sa kasaysayan ng bayan", "Kasanayan sa paggawa"],
+      ["Ayon sa akda, ano ang pangunahing sumasalamin sa pagkataong Pilipino?", "Wikang Filipino", "Wikang Ingles", "Wikang Espanyol", "Wikang Latin"],
+      ["Anong taon sumiklab ang giyerang Pilipino-Espanyol na nakilala bilang “sigaw sa Pugadlawin”?", "1896", "1565", "1898", "1872"],
+      ["Anong kilusang mapagpalaya ang nagtagumpay sa himagsikan laban sa Espanya ayon sa akda?", "Katipunan", "La Liga Filipina", "Kilusang Propaganda", "Hukbalahap"],
+      ["Aling konstitusyon ang tinawag na malinaw na panandang bato sa kasaysayan na nagtampok sa katangiang estado ng Pilipinas?", "Konstitusyong Malolos", "Konstitusyon ng 1935", "Konstitusyon ng 1973", "Konstitusyon ng 1987"],
+      ["Ano ang tinawag na “gintong mohon” sa kasaysayan ng sibilisasyong Pilipino?", "Paggawa", "Relihiyon", "Kalakalan", "Edukasyon"],
+      ["Anong tanong ang ginagamit para makilatis ang uri ng talino o ideolohiya?", "Para kanino ang talino?", "Saan galing ang talino?", "Kailan nalikha ang talino?", "Gaano katagal ang talino?"],
+      ["Anong uri ng kontradiksiyon ang namamagitan sa iilang angkan ng Diyos at sa masa?", "Antagonistiko", "Di-antagonistiko", "Pansamantala", "Biyolohikal"],
+      ["Saang bulwagan ng PUP ibinahagi ng manunulat ang mga kabatiran sa talamitan-diwa noong Agosto 20, 2004?", "Bulwagang Amado V. Hernandez", "Bulwagang Rizal", "Bulwagang Mabini", "Bulwagang Bonifacio"]
+    ]
+  },
+  {
+    name: "Part 3",
+    title: "Kasaysayan ng Ortograpiyang Filipino",
+    q: [
+      ["Ilang letra ang Abakadang Tagalog (1976) ayon sa talahanayan?", "20", "28", "17", "31"],
+      ["Ilang letra ang Bagong Alpabetong Pilipino (1981)?", "31", "28", "20", "17"],
+      ["Ilang letra ang Alpabetong Filipino (1987)?", "28", "31", "20", "17"],
+      ["Ilan ang patinig at katinig sa Baybayin?", "3 patinig at 14 katinig", "5 patinig at 15 katinig", "5 patinig at 23 katinig", "3 patinig at 17 katinig"],
+      ["Ilan ang patinig at katinig sa Alpabetong Filipino (1987)?", "5 patinig at 23 katinig", "5 patinig at 15 katinig", "3 patinig at 14 katinig", "5 patinig at 26 katinig"],
+      ["Anong kautusan ang nagpatibay sa Ortograpiya 2013?", "Kautusang Pangkagawaran Blg. 34, s. 2013", "Kautusang Pangkagawaran Blg. 104, s. 2009", "Kautusang Pangkagawaran Blg. 45, s. 2001", "Kautusang Pangkagawaran Blg. 74, s. 2009"],
+      ["Anong kautusan ang nagpatibay sa Ortograpiya 2009?", "Kautusang Pangkagawaran Blg. 104, s. 2009", "Kautusang Pangkagawaran Blg. 34, s. 2013", "Kautusang Pangkagawaran Blg. 45, s. 2001", "Kautusang Pangkagawaran Blg. 74, s. 2009"],
+      ["Aling kagawaran ang naglabas ng Kautusang Pangkagawaran Blg. 45, s. 2001?", "Kagawaran ng Edukasyon, Kultura at Isports", "Kagawaran ng Edukasyon", "Komisyon sa Wikang Filipino", "Komisyon sa Mataas na Edukasyon"],
+      ["Ilan ang hiram na letra sa 28-letrang ortograpiya ayon sa talahanayan?", "8", "11", "3", "5"],
+      ["Ilang letra ang Abecedario ayon sa talahanayan?", "28", "20", "31", "17"],
+      ["Ano ang tatlong patinig ng Baybayin ayon sa talahanayan?", "a, e-i at o-u", "a, e at i", "a, i at u", "e, o at u"],
+      ["Ano ang tawag ng mga katutubo sa tuldok na inilalagay sa ibabaw o ilalim ng simbolo ng Baybayin para magbago ang tunog ng patinig?", "Kudlit", "Corlit", "Bantas", "Tuldok-kuwit"],
+      ["Alin ang walong hiram na letra sa ortograpiya ayon sa talahanayan?", "c, f, j, ñ, q, v, x at z", "c, ch, f, j, ll, ñ, q, rr, v, x at z", "b, d, g, h, k, l, m, n", "a, e, i, o at u"],
+      ["Alin ang may <strong>pinakamaraming</strong> letra sa talahanayan?", "Bagong Alpabetong Pilipino (1981)", "Abecedario", "Alpabetong Filipino (1987)", "Abakadang Tagalog (1976)"],
+      ["Alin ang may <strong>pinakakaunting</strong> letra sa talahanayan?", "Baybayin", "Abakadang Tagalog (1976)", "Abecedario", "Alpabetong Filipino (1987)"],
+      ["Ilan ang patinig at katinig sa Abakadang Tagalog (1976)?", "5 patinig at 15 katinig", "3 patinig at 14 katinig", "5 patinig at 23 katinig", "5 patinig at 26 katinig"],
+      ["Aling mga letra ang tinanggal sa Alpabetong Filipino (1987)?", "ch, ll at rr", "k, ng at w", "c, f at j", "ñ, q at x"],
+      ["Aling mga letra ng Baybayin ang tinanggal sa Abecedario?", "k, ng at w", "a, e at i", "c, ch at f", "b, d at g"],
+      ["Ayon kay Garcia <em>et al.</em> (2010), ano ang kinakatawan ng dalawang guhit na patindig (ll) sa pagsulat ng alibata?", "Pagtatapos ng pangungusap", "Pagtanggal ng ponemang /a/", "Pagbigkas na /o/-/u/", "Simula ng talata"],
+      ["Ayon kay Garcia <em>et al.</em> (2010), ano ang ginagawa ng krus (+) sa ibaba ng isang simbolo sa alibata?", "Tinatanggal nito ang ponemang /a/", "Ginagawa nitong /e/-/i/ ang tunog", "Ginagawa nitong /o/-/u/ ang tunog", "Tinatapos nito ang pangungusap"],
+      ["Ano ang bigkas ng simbolo sa alibata kapag may tuldok sa ibabaw nito?", "/e/-/i/", "/o/-/u/", "/a/", "Walang patinig"]
+    ]
+  },
+  {
+    name: "Part 4",
+    title: "Sistematikong Multilingguwalismo",
+    q: [
+      ["Sino ang gumuhit ng <em>political cartoon</em> na “School Begins” noong Enero 1899?", "Louis Dalrymple", "Jorge Bocobo", "Bonifacio Sibayan", "Andrew Gonzalez"],
+      ["Sino ang guro sa “School Begins” na personipikasyon ng pamahalaan ng Estados Unidos?", "Uncle Sam", "John Bull", "Lady Liberty", "Pangulong McKinley"],
+      ["Anong apat na teritoryo ang nakasulat sa sinturon ng makukulit na bata sa <em>cartoon</em>?", "Philippines, Hawaii, Porto Rico at Cuba", "Philippines, Guam, Alaska at Texas", "Philippines, Hawaii, California at Cuba", "Puerto Rico, Cuba, Arizona at New Mexico"],
+      ["Sino ang nag-utos noong 1939 na maaaring gamitin ang unang wika bilang <em>auxiliary</em> na wikang panturo?", "Jorge Bocobo", "Manuel Quezon", "Bonifacio Sibayan", "Corazon Aquino"],
+      ["Anong taon ipinatupad ang sistematikong multilingguwalismo sa pamamagitan ng DepEd Order No. 74?", "2009", "1973", "1974", "1987"],
+      ["Anong halimbawa ang ginamit para ipaliwanag ang <em>path dependence</em> ni Paul David?", "Sistemang QWERTY", "Assembly line", "Baybayin", "Internet"],
+      ["Ilang taon ang kailangan ng bata para lubusang matutuhan ang kanyang unang wika, ayon sa buod ng sistematikong multilingguwalismo?", "Hindi bababa sa labindalawang taon", "Hindi bababa sa anim na taon", "Hindi bababa sa tatlong taon", "Hindi bababa sa walong taon"],
+      ["Ilan ang <em>transitional point</em> sa <em>timeline</em> ng kasaysayan ng pagpaplano sa wika?", "Labindalawa", "Sampu", "Siyam", "Pito"],
+      ["Ayon kay Andrew Gonzalez, ano ang likas na katangian ng nasyonalistang diskurso?", "Kawalan ng aspekto ng pagmamadali", "Labis na pagmamadali", "Pagtutol sa wikang pambansa", "Pagkabatay sa pananaliksik"],
+      ["Alin ang nangungunang puwersang sumusuporta sa hegemonya ng Ingles ayon sa papel?", "Kolonyal na agenda ng Estados Unidos", "<em>Path dependence</em>", "Pagtutol ng ilang pangkat etniko", "Pedagohikal na diskurso"],
+      ["Anong taon ipinatupad ang ikatlong bilingguwalismo na nag-utos na gamitin ang Ingles at Pilipino?", "1974", "1939", "1987", "2009"],
+      ["Anong taon unang pinangalanang batayan ng bubuuing wikang pambansa ang Tagalog?", "1935", "1959", "1973", "1987"],
+      ["Alin ang apat na semiotikong antas ng “School Begins”?", "Hayagang diskurso, talinghagang politikal, makalumang talinghagang pedagohikal at makabagong talinghagang pedagohikal", "Hayagang diskurso, talinghagang relihiyoso, talinghagang ekonomiko at talinghagang kultural", "Literal, simboliko, historikal at pilosopikal", "Biswal, tekstuwal, pandinig at pandamdam"],
+      ["Sino ang nagsimulang magpatupad dito sa Pilipinas ng pedagohiyang ipinangako ng “School Begins”?", "Ang mga Thomasites", "Ang mga Pensionado", "Ang mga Katipunero", "Ang mga prayle"],
+      ["Anong kilalang metapora ang batayan ng asimilisasyonistang estratehiya ng mga Amerikano?", "<em>Melting pot</em>", "<em>Salad bowl</em>", "<em>Big Man</em>", "<em>Global village</em>"],
+      ["Sino ang batikang lingguwistang nagsabing umusbong lamang ang pedagohikal na diskurso tungkol sa wikang pambansa noong huling mga taon ng dekada sisenta at unang mga taon ng dekada sitenta?", "Bonifacio Sibayan", "Andrew Gonzalez", "Isagani Cruz", "Ricardo Nolasco"],
+      ["Anong sistemang pangwika ang ipinataw ng mga Amerikano sa kabataang Pilipino mula noong 1901?", "Monolingguwalismong Ingles", "Bilingguwalismong Ingles at Tagalog", "Multilingguwalismo", "Monolingguwalismong Espanyol"],
+      ["Anong taon pinalitan ang pangalang “Tagalog” ng pangalang “Pilipino” para sa wikang pambansa?", "1959", "1935", "1940", "1973"],
+      ["Anong taon unang ginawang pang-akademikong asignatura ang wikang Tagalog?", "1940", "1935", "1959", "1974"],
+      ["Ayon kay Demeterio, anong taon pinangalanang “Filipino” ng konstitusyon ang wikang pambansang dating tinatawag na Pilipino?", "1987", "1973", "1959", "2009"],
+      ["Alin ang nangunguna sa mga puwersang sumusuporta sa pagpapalaganap at pagpapaunlad ng wikang pambansa ayon sa papel?", "Diskurso ng nasyonalismo", "Kolonyal na agenda ng Estados Unidos", "<em>Path dependence</em>", "Pagtutol ng ilang pangkat etniko"],
+      ["Anong salita ang ginamit para sa mapapala ng karaniwang Pilipinong mag-aaral sa harap ng Ingleserong propesor?", "“<em>Nosebleed</em>”", "“<em>Burnout</em>”", "“<em>Blackout</em>”", "“<em>Shutdown</em>”"],
+      ["Ilang taong masinsinang pag-aaral sa ikalawa o sa ikatlong wika ang kailangan ng bata bago ito gamitin bilang midyum sa pagtuturo?", "Hindi bababa sa anim na taon", "Hindi bababa sa labindalawang taon", "Hindi bababa sa isang taon", "Hindi bababa sa dalawang taon"]
+    ]
+  },
+  {
+    name: "Part 5",
+    title: "Intelektuwalismo at Wika",
+    q: [
+      ["Anong uri ng kolonyalismo ang nagpanatili sa mga institusyon at wika ng India, Indonesia at Vietnam?", "<em>Indirect colonialism</em>", "<em>Direct colonialism</em>", "Neokolonyalismo", "Piyudalismo"],
+      ["Ano ang dalawang dahilan ng pagkakaiba ng Pilipinas sa mga karatig-bansang Asyano sa sining at kultura?", "Pagkakaiba ng sistema ng kolonyalismo at kawalan ng matatag na sibilisasyon noong sinakop ang Pilipinas", "Kakulangan sa likas na yaman at kaunting populasyon", "Kawalan ng wika at relihiyon", "Mahabang panahong hindi nasakop"],
+      ["Paano inilarawan ni Constantino ang mga <em>mental technicians</em>?", "Biktima at daluyan ng kolonyal na kamalayan", "Tunay na mga intelektuwal ng bayan", "Mga siyentipikong lumalaban sa kolonyalismo", "Mga gurong makabayan"],
+      ["Ano ang tingin ng maraming pamilya sa edukasyon ayon sa sanaysay?", "Instrumento ng personal na ambisyon, mataas na kita at katayuan", "Daan sa paglilingkod sa bayan", "Paraan ng pagpapalaganap ng wikang pambansa", "Paraan ng pagtuklas ng kasaysayan"],
+      ["Aling mga bansa ang umunlad nang husto gamit ang sariling wika ayon kay Constantino?", "Hapon, Taiwan at South Korea", "India, Indonesia at Vietnam", "Singapore, Malaysia at Thailand", "Cambodia, Laos at Myanmar"],
+      ["Ano ang nangyayari sa pag-iisip kapag naging sagabal ang wika, ayon sa sanaysay?", "Nababansot o nababaog ang pag-iisip at nagbubunga ng kulturang bansot", "Lalo itong umuunlad", "Napapalitan ito ng banyagang kultura nang walang epekto", "Nagiging mas mabilis ang pag-aaral"],
+      ["Ano ang sinasabi ni Constantino na wala sa atin, di tulad ng sa ibang bansa?", "<em>Intellectual tradition</em>", "Sariling wika", "Mataas na literacy", "Mga paaralan"],
+      ["Paano inilarawan ni Constantino ang wikang Filipino?", "Wikang mapagpalaya", "Wikang banyaga", "Wikang pang-aliw lamang", "Wikang pambahay lamang"],
+      ["Saan inilathala ang sanaysay na ito ayon sa talababa?", "<em>Mga Piling Diskurso sa Wika at Lipunan</em>, inedit nina Pamela C. Constantino at Monico M. Atienza", "<em>Wika, Linggwistika at Bilinggwalismo sa Pilipinas</em>, inedit nina Constantino, Gonzales at Ramos", "<em>Filipino o Pilipino?</em>, inedit nina Constantino, Sikat at Cruz", "<em>Malay</em>, Tomo XXVIII Blg. 1"],
+      ["Ano ang ipinagmamalaki ng bansa ayon kay Constantino ngunit lumilikha pa rin ng mamamayang walang karanasang intelektuwal?", "Mataas na antas ng <em>literacy</em>", "Mataas na antas ng kita", "Malawak na teritoryo", "Mahabang kasaysayan ng kalayaan"],
+      ["Ayon sa sanaysay, ano ang naging bunga ng mahabang kasaysayan ng paggamit ng Ingles sa Pilipinas?", "Hindi ito nagbunga ng kaunlaran, maliban sa mga nagtatrabaho sa mga dayuhang kompanya o sa ibang bansa", "Umunlad ang lahat ng Pilipino", "Naging mas matatag ang wikang pambansa", "Nawala ang kolonyal na pananaw"],
+      ["Bakit sagabal sa pag-iisip ang wikang banyaga bilang wikang panturo ayon kay Constantino?", "Dapat munang masanay ang mag-aaral sa bagong mga tunog, tono at balangkas ng pangungusap", "Dahil mahirap ang mga asignatura", "Dahil kulang ang mga aklat sa Ingles", "Dahil ayaw ng mga guro sa wikang banyaga"],
+      ["Ano ang wika ayon kay Constantino?", "Instrumento ng pag-iisip", "Palamuti ng pananalita", "Kasangkapan lamang sa kalakalan", "Sagisag ng kapangyarihan ng dayuhan"],
+      ["Ano ang dapat likhain ng edukasyon ayon kay Constantino?", "Mga Pilipinong naniniwalang pantay sila sa ibang sambayanan", "Mga manggagawang bihasa sa Ingles", "Mga propesyonal para sa dayuhang kompanya", "Mga mamamayang sumusunod sa elite"],
+      ["Tatak ng aling mananakop ang lalong malalim na nakaukit sa mga institusyon at isip ng mga Pilipino ayon kay Constantino?", "Mga Amerikano", "Mga Hapon", "Mga Olandes", "Mga Portuges"],
+      ["Bakit mahal ang pagtatamo ng mataas na kaalaman sa bansa ayon sa sanaysay?", "Dahil kadalasang negosyong pinatutubuan ang edukasyon", "Dahil kaunti ang mga paaralan", "Dahil mahal ang mga aklat sa Filipino", "Dahil walang pondo ang gobyerno"],
+      ["Ano ang nagiging papel ng mga tagatanggap ng <em>miseducation</em> sa lipunan ayon kay Constantino?", "Nagiging <em>miseducators</em> sila ng lipunan", "Nagiging tagapagtanggol sila ng wikang pambansa", "Nagiging mga tunay na intelektuwal sila", "Nagiging mga radikal sila"],
+      ["Anong rekord ang kailangan ng sinumang gustong magtagumpay sa daigdig ng mga <em>elite</em>?", "Malinis na rekord", "Rekord ng pagkakapanalo sa paligsahan", "Rekord ng paglahok sa protesta", "Rekord ng pagsulat ng mga akda"],
+      ["Ano ang tendensiya ng mga nakatatanggap ng edukasyon na nagmumula sa mga grupong katamtaman o malaki ang kita?", "Paboran ang kasalukuyang sistemang panlipunan", "Labanan ang kasalukuyang sistemang panlipunan", "Iwasan ang edukasyon", "Ipalaganap ang wikang pambansa"],
+      ["Ano ang mas nakaaakit sa mga estudyante kaysa sa misteryo at abentura ng intelektuwalisasyon?", "Kaalwanang materyal at aliwang hungkag", "Mga aklat ng pilosopiya", "Mga talakayang pampulitika", "Mga akda ng mga pantas"],
+      ["Saan nagmumula ang artipisyal na kulturang epektibong kinakalat ayon sa sanaysay?", "Kanluran", "Silangan", "Timog-Silangang Asya", "Latin Amerika"],
+      ["Alin ang mga hudyat ng pamamayani ng wikang pambansa ayon kay Constantino?", "Mga pelikulang Pilipino, mga popular na programa sa telebisyon, radyo at mga pahayagang Pilipino", "Mga aklat sa Ingles at mga dayuhang pelikula", "Mga kasunduan sa ibang bansa", "Mga pagsusulit sa Ingles"],
+      ["Sino ang nagmungkahi ng “universal approach” para sa wikang pambansa sa 1971 Kombensiyong Konstitusyonal ayon sa karugtong na papel ni Ernesto Constantino?", "Mga lingguwist ng Unibersidad ng Pilipinas", "Mga lingguwist ng Pamantasang De La Salle", "Mga opisyal ng Kagawaran ng Edukasyon", "Mga misyonerong Amerikano"]
+    ]
+  },
+  {
+    name: "Part 6",
+    title: "Wika, Pananaliksik at Internasyonalisasyong Akademiko",
+    q: [
+      ["Alin ang pamantayan ng <em>QS University Rankings: Asia</em> na may <strong>pinakamalaking</strong> bigat (30%)?", "Reputasyon sa pananaw ng mga akademiko", "Reputasyon sa pananaw ng mga tagaempleyo", "<em>Ratio</em> ng <em>full-time</em> na guro at mag-aaral", "Bilang ng <em>citation</em> ng bawat papel"],
+      ["Gaano kalaki ang bigat ng pananaliksik sa <em>QS University Rankings: Asia</em> ayon sa konserbatibong pagtaya ng papel?", "56%", "30%", "15%", "40%"],
+      ["Ilang pamantasang Pilipino ang nasa nangungunang 100 ng <em>QS University Rankings: Asia</em> 2014?", "Isa lamang: UP-Diliman", "Dalawa: UP at Ateneo", "Tatlo", "Wala"],
+      ["Sino ang lumikha ng modelo ng pamantasang pansaliksik, at saang estado niya itinatag ang Pamantasan ng Berlin?", "Wilhelm von Humboldt; Prussia", "Wilhelm von Humboldt; Inglatera", "Louis Dalrymple; Estados Unidos", "Raymond Tan; Alemanya"],
+      ["Ano ang <em>Lehrfreiheit</em> sa modelong Humboldtiyano?", "Kalayaan sa pagtuturo ng mga guro", "Kalayaan sa pagkatuto ng mga mag-aaral", "Kalayaan sa pananampalataya", "Kalayaan sa pagbabayad ng matrikula"],
+      ["Ano ang average na bilang ng pagtingin sa bawat papel na nakasulat sa Filipino sa pahina ni Demeterio sa Academia.edu (Tsart 4)?", "739.5", "61.2", "335.8", "12,572"],
+      ["Alin ang <strong>nag-iisang</strong> <em>journal</em> sa Scopus na tumatanggap ng artikulong nakasulat sa Filipino?", "<em>Humanities Diliman</em>", "<em>Malay</em>", "<em>Daluyan</em>", "<em>Philippine Studies</em>"],
+      ["Anong sariling bibliyometrikong sistema ang ginawa ng Thailand noong 2004?", "Thai-Journal Citation Index (TCI)", "Philippine Journal Citation Index Database", "Scopus-Elsevier", "Institute of Scientific Information"],
+      ["Sino ang tumawag ng “gray literature” sa mga artikulong nasa labas ng listahan ng Scopus at ISI?", "Flor Lacanilao", "Ramon Guillermo", "Raymond Tan", "Wilhelm von Humboldt"],
+      ["Ano ang kabuuang bilang ng publikasyon ng Pilipinas sa Scopus ayon sa Tsart 3?", "18,032", "27,029", "8,044", "2,606"],
+      ["Aling kompanya ang gumagawa ng <em>QS University Rankings: Asia</em>?", "Quacquarelli Symonds Limited", "Scopus-Elsevier", "Thomson Reuters", "Institute of Scientific Information"],
+      ["Ilang pamantasan mula sa rehiyong ASEAN ang nakapasok sa nangungunang 100 ng <em>QS University Rankings: Asia</em> noong 2014?", "12", "5", "20", "100"],
+      ["Aling bansang ASEAN ang may <strong>pinakamaraming</strong> kabuuang publikasyon sa Scopus ayon sa Tsart 3?", "Singapore", "Malaysia", "Thailand", "Indonesia"],
+      ["Ano ang <strong>pinakasentrong</strong> dahilan ng hindi kaaya-ayang katayuan ng Pilipinas sa pananaliksik ayon sa papel?", "Kawalan ng kamalayan sa konsepto ng pamantasang pansaliksik ni Humboldt", "Kakulangan ng mga guro sa Ingles", "Pagbabawal sa pananaliksik", "Kawalan ng mga pamantasan"],
+      ["Sino ang nagmungkahi ng pagtangkilik at pagpapaunlad sa Philippine Journal Citation Index Database (PJCID)?", "Ramon Guillermo", "Flor Lacanilao", "Raymond Tan", "Wilhelm von Humboldt"],
+      ["Aling modelo ng pamantasang pansaliksik ang tinawag na mestisong modelo ng Oxbridge at Aleman?", "Modelong Amerikano", "Modelong Asyano", "Modelong Global", "Modelong Humboldtiyano"],
+      ["Gaano kalaki ang bigat ng bawat isa sa proporsiyon ng internasyonal na guro, internasyonal na mag-aaral at mga <em>exchange student</em> sa <em>QS University Rankings: Asia</em>?", "2.5%", "10%", "15%", "20%"],
+      ["Ilan ang pamantayan ng <em>QS University Rankings: Asia</em> ayon sa papel?", "Siyam", "Lima", "Pito", "Sampu"],
+      ["Aling pamantasan ang <strong>tanging</strong> nagtuturing na kapantay ng mga <em>journal</em> sa Scopus-Elsevier at ISI ang mga <em>journal</em> na may akreditasyon ng CHED?", "Pamantasang Silliman", "Pamantasang Ateneo de Naga", "Unibersidad ng Pilipinas-Diliman", "Pamantasang De La Salle"],
+      ["Saang pamantasan nakalagak ang PJCID ayon sa web address nito?", "Pamantasang Ateneo de Naga", "Pamantasang Silliman", "Pamantasang De La Salle", "Unibersidad ng Santo Tomas"],
+      ["Alin ang iba pang mga modelo ng pamantasang pansaliksik na tinalakay ng papel bukod sa Humboldtiyano?", "Oxbridge, Amerikano, Asyano at umuusbong na modelong global", "Oxbridge, Pranses, Ruso at Aprikano", "Amerikano, Hapones, Koreano at Tsino", "Aleman, Pranses, Italyano at Espanyol"],
+      ["Anong <em>journal</em> na nakasulat sa Filipino ng Pamantasang De La Salle ang binanggit ng papel?", "<em>Malay</em>", "<em>Daluyan</em>", "<em>Humanities Diliman</em>", "<em>Lumina</em>"],
+      ["Ano ang <strong>pinakamabisang</strong> puwersang mag-uugnay sa mananaliksik na Pilipino at sa bayang gagamit ng kanyang nasaliksik ayon sa papel?", "Ang paggamit ng wikang Filipino sa buong siklo ng pananaliksik", "Isang elektronikong tagasalin", "Isang makabagong <em>software</em>", "Ang paglalathala sa mga <em>journal</em> sa ibang bansa"]
+    ]
+  },
+  {
+    name: "Part 7",
+    title: "Humanismo sa Globalismo",
+    q: [
+      ["Sino ang bumuo ng <em>Three Circles of World Englishes</em> noong 1990?", "Braj Kachru", "Robert Phillipson", "Seth Mydans", "Claire Kramsch"],
+      ["Alin ang mga halimbawa ng bansang nasa <em>Outer Circle</em>?", "India at Pilipinas", "USA at UK", "China at Russia", "Brazil at Japan"],
+      ["Ano ang tawag ni Phillipson sa patuloy na pagdomina ng Ingles maging sa postkolonyal na kondisyon?", "Lingguwistikong imperyalismo", "<em>Hybridization</em>", "Glokalisasyon", "<em>Convergence</em>"],
+      ["Ano ang ultimong epekto ng globalisasyon ayon sa akda?", "<em>Convergence</em>: pagiging ugnay-ugnay, pare-pareho, iisa", "<em>Divergence</em>: pagiging watak-watak", "Pagbabalik sa katutubong kultura", "Pagkawala ng lahat ng organisasyong pandaigdig"],
+      ["Anong programa ng United Nations ang ipinatutupad sa Pilipinas para sa paggamit ng unang wika sa edukasyon?", "MTB-MLE", "Executive Order No. 210, s. 2003", "1974 Bilingual Policy", "Cultural Landscape Preservation"],
+      ["Alin ang eksperimentong isinagawa noong 1948–54 at 1961–64 para patunayan ang bisa ng unang wika?", "Iloilo Experiment", "Rizal Experiment", "Lubuagan Project", "First Language Component Bridging Program"],
+      ["Ano ang layunin ng Executive Order No. 210, s. 2003 ng gobyernong Arroyo?", "Palakasin ang paggamit ng Ingles bilang midyum ng pagtuturo", "Ipatupad ang MTB-MLE", "Gawing opisyal na wikang panturo ang Filipino", "Ipagbawal ang paggamit ng Ingles sa paaralan"],
+      ["Ilang estado (62%) ng Estados Unidos ang nagpatibay ng Ingles bilang opisyal na wika noong 2009?", "31", "50", "25", "12"],
+      ["Ilang buhay na wika ang natitira sa mundo ayon sa <em>Ethnologue</em> 2018 (ika-21 edisyon)?", "7,097", "6,777", "20,000", "5,000"],
+      ["Laban sa anong wika bilang midyum ng pagtuturo ang Soweto Uprising noong 1976 sa South Africa?", "Afrikaans", "Ingles", "Zulu", "Swahili"],
+      ["Anong pagkaing Pilipino ang napilitang ipagbili ng KFC sa Pilipinas?", "Arroz caldo", "Sinigang", "Pancit", "Adobo"],
+      ["Anong wika ang nawalan ng katutubong tagapagsalita at sumanga bilang Pranses, Italyano, Espanyol, Rumano at Portuges?", "Latin", "Griyego", "Sanskrit", "Arabic"],
+      ["Aling bansa ang gumamit ng Swahili bilang katutubong alternatibo sa Aleman at Ingles para sa opisyal at pambansang wika?", "Tanzania", "South Africa", "India", "Pakistan"],
+      ["Ano ang tawag sa <em>trend</em> ng pagpepreserba sa mga minanang elemento ng kultura at pagprotekta sa mga lokal at rural na kultura, kasaysayan at tradisyon?", "<em>Cultural Landscape Preservation</em>", "Glokalisasyon", "<em>Linguistic imperialism</em>", "<em>Hybridization</em>"],
+      ["Ilan ang nagsasalita ng Ingles bilang unang wika ayon sa akda?", "400 milyon", "300 milyon", "750 milyon", "1 bilyon"],
+      ["Anong dalawang wika ang ginagamit sa komunikasyon sa pagitan ng mga estado at ng gobyerno ng India ayon sa Konstitusyon ng 1950?", "Hindi at Ingles", "Hindi at Urdu", "Ingles at Sanskrit", "Tamil at Ingles"],
+      ["Ano ang wika ayon kay Pyrkosz?", "Panloob na ekspresyon ng kultura", "Kasangkapan lamang sa kalakalan", "Sagisag ng kapangyarihan ng estado", "Resulta ng globalisasyon"],
+      ["Ano ang tawag sa paghahalo ng global sa lokal na kultura ayon sa akda?", "Glokalisasyon o <em>hybridization</em>", "<em>Convergence</em>", "Monokultura", "<em>Divergence</em>"],
+      ["Alin ang tatlong bilog sa <em>Three Circles of World Englishes</em>?", "<em>Inner Circle</em>, <em>Outer Circle</em> at <em>Expanding Circle</em>", "<em>Inner Circle</em>, <em>Middle Circle</em> at <em>Outer Circle</em>", "<em>Core Circle</em>, <em>Outer Circle</em> at <em>Global Circle</em>", "<em>Local Circle</em>, <em>National Circle</em> at <em>World Circle</em>"],
+      ["Aling sistema ng pagsulat sa Japan ang ginagamit para sa mga salitang banyaga ayon sa akda?", "Katakana", "Hiragana", "Kanji", "Baybayin"],
+      ["Anong taon lamang sinimulan ang MTB-MLE sa Pilipinas ayon sa akda?", "2012", "1974", "2003", "2009"],
+      ["Ano ang iba pang tawag sa <em>Filipino English</em>, na tinangkang angkinin ng ilang akademiko bilang katutubong wika noong dekada 90?", "Fil-lish o Taglish", "Konyo", "Bekimon", "Jejemon"],
+      ["Aling kompanya ang nalulugi ng 20% sa Pilipinas habang lumalakas ang Jollibee ayon sa akda?", "McDonald’s", "KFC", "Starbucks", "Coca-Cola"],
+      ["Ilang hiwalay na wika ang bumubuo sa Papua New Guinea ayon sa akda?", "700", "17,508", "890", "200"]
+    ]
+  }
+];
+
+const letters = ["A", "B", "C", "D"];
+const tabs = document.getElementById("tabs");
+const summary = document.getElementById("summary");
+const form = document.getElementById("quiz");
+let current = 0;
+let items = [];
+
+const shuffle = (list) => {
+  const copy = [...list];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+};
+
+const sentence = (text) => (/[.?!](<\/\w+>)*[”"]?$/.test(text) ? text : /”$/.test(text) ? text.replace(/”$/, ".”") : text + ".");
+
+const renderTabs = () => {
+  tabs.innerHTML = lessons
+    .map((l, k) => `<button type="button" class="tab" data-k="${k}" aria-current="${k === current}">${l.name}<small>${l.title}</small></button>`)
+    .join("");
+};
+
+const renderQuiz = () => {
+  items = lessons[current].q.map(([q, a, ...wrong]) => ({ q, a, options: a === "True" || a === "False" ? ["True", "False"] : shuffle([a, ...wrong]) }));
+  summary.hidden = true;
+  form.classList.remove("locked");
+  form.innerHTML = `
+    <header class="heading">
+      <h2>${lessons[current].name}: ${lessons[current].title}</h2>
+      <p class="count">Answered <output id="count">0</output> of ${items.length}</p>
+    </header>
+    <ol>
+      ${items.map((it, n) => `
+        <li class="item" style="--i:${n}">
+          <fieldset>
+            <legend><span class="num">${n + 1}</span><span>${it.q}</span></legend>
+            <div class="choices">
+              ${it.options.map((o, j) => `
+                <label class="choice">
+                  <input type="radio" name="q${n}" value="${j}">
+                  <span class="key">${letters[j]}</span>
+                  <span>${sentence(o)}</span>
+                </label>`).join("")}
+            </div>
+            <p class="note" hidden></p>
+          </fieldset>
+        </li>`).join("")}
+    </ol>
+    <menu class="actions">
+      <li><button type="submit" class="btn" id="submit" disabled>Submit answers</button></li>
+      <li><button type="button" class="btn quiet" id="clear">Clear answers</button></li>
+    </menu>`;
+};
+
+const selectLesson = (k) => {
+  current = k;
+  renderTabs();
+  renderQuiz();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+};
+
+tabs.addEventListener("click", (e) => {
+  const button = e.target.closest(".tab");
+  if (button) selectLesson(Number(button.dataset.k));
+});
+
+form.addEventListener("change", () => {
+  const answered = items.filter((_, n) => form.elements["q" + n].value !== "").length;
+  document.getElementById("count").textContent = answered;
+  document.getElementById("submit").disabled = answered < items.length;
+});
+
+form.addEventListener("click", (e) => {
+  if (e.target.id === "clear") renderQuiz();
+});
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  let right = 0;
+  items.forEach((it, n) => {
+    const fieldset = form.querySelectorAll("fieldset")[n];
+    const labels = fieldset.querySelectorAll(".choice");
+    const correct = it.options.indexOf(it.a);
+    const chosen = Number(form.elements["q" + n].value);
+    labels[correct].classList.add("is-correct");
+    if (chosen === correct) {
+      right++;
+    } else {
+      labels[chosen].classList.add("is-wrong");
+    }
+    fieldset.querySelectorAll("input").forEach((input) => (input.disabled = true));
+    const note = fieldset.querySelector(".note");
+    note.textContent = chosen === correct ? "Correct." : `Incorrect. The correct answer is ${letters[correct]}.`;
+    note.hidden = false;
+  });
+  form.classList.add("locked");
+  document.getElementById("submit").disabled = true;
+  const total = items.length;
+  const percent = Math.round((right / total) * 100);
+  const verdict = percent === 100 ? "Perfect score. Outstanding work!" : percent >= 80 ? "Great job! You are almost there." : percent >= 60 ? "Good effort. Review the items marked incorrect." : "Keep studying. Review the readings and try again.";
+  summary.innerHTML = `
+    <h2>${lessons[current].name} Results</h2>
+    <dl class="stats">
+      <div class="stat ok"><dt>Correct</dt><dd>${right}</dd></div>
+      <div class="stat bad"><dt>Incorrect</dt><dd>${total - right}</dd></div>
+      <div class="stat"><dt>Score</dt><dd>${percent}%</dd></div>
+    </dl>
+    <div class="meter" role="img" aria-label="Score: ${percent} percent"><i id="meter"></i></div>
+    <p class="verdict">${verdict}</p>
+    <menu class="actions"><li><button type="button" class="btn" id="retake">Retake this part</button></li></menu>`;
+  summary.hidden = false;
+  requestAnimationFrame(() => requestAnimationFrame(() => (document.getElementById("meter").style.width = percent + "%")));
+  summary.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+summary.addEventListener("click", (e) => {
+  if (e.target.id === "retake") {
+    renderQuiz();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+});
+
+renderTabs();
+renderQuiz();
+</script>
+</body>
+</html>
